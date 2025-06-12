@@ -7,3 +7,4 @@ https://en.wikipedia.org/wiki/Simplified_Molecular_Input_Line_Entry_System
 ## Header
 
 ### Header 2
+<b>Magnus</b>
